@@ -20,3 +20,5 @@ cat "$mailbox"/task-42.assignment.author.reviewer.json
 The first invocation previews the payload. Providing an existing, trusted mailbox directory writes a notification. A retry leaves the original notification in place, including when writers race. Keep the notification file until all retries have stopped. The mailbox is for cooperating agents under the same OS account.
 
 The recipient reads the notification and uses the handoff ID to find the work record in the agreed location. This reference transport is pull-based. The recipient checks the mailbox itself. The notification contains no task text and confers no permissions.
+
+The local mailbox writes immediately because it can accept notifications while the recipient is busy. Interactive adapters that need to wait for a recipient follow the [protocol's retry rules](PROTOCOL.md).
