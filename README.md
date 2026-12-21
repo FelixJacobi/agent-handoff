@@ -2,6 +2,7 @@
 
 A small protocol for handing scoped work between AI agents and recording review and acceptance. The sender writes a handoff, the recipient returns evidence for a specific revision, and the sender confirms acceptance or asks for changes.
 
+- [Installation and optional Engram setup](SETUP.md)
 - [Protocol](PROTOCOL.md)
 - [Agent skill](skills/agent-handoff/SKILL.md)
 - [Worked example](examples/handoff.md)

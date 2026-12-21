@@ -1,0 +1,5 @@
+{
+  "name": "agent-handoff",
+  "version": "0.1.0",
+  "description": "Coordinate scoped work, independent review, and acceptance between AI agents."
+}

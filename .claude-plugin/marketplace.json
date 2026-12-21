@@ -1,0 +1,12 @@
+{
+  "name": "handoff-local",
+  "owner": {
+    "name": "Agent Handoff"
+  },
+  "plugins": [
+    {
+      "name": "agent-handoff",
+      "source": "./"
+    }
+  ]
+}
