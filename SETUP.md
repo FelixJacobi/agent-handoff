@@ -27,11 +27,11 @@ agy plugin install "$PWD"
 agy plugin list
 ```
 
-Check that `agent-handoff` is enabled and provides one skill, then start a new session. See the [Antigravity plugin documentation](https://antigravity.google/docs/plugins/).
+Check that `agent-handoff` is enabled and provides the `agent-handoff` and `agent-coordinator` skills, then start a new session. See the [Antigravity plugin documentation](https://antigravity.google/docs/plugins/).
 
 ## Other local agents
 
-For a host with Agent Skills support, copy the complete [skill directory](skills/agent-handoff) to its documented skills directory. From a separate shell, you can run the optional notification helper using the [checkout-based example](README.md#try-a-local-notification).
+For a host with Agent Skills support, copy the complete [handoff skill directory](skills/agent-handoff) and, when needed, the supplementary [coordinator skill directory](skills/agent-coordinator) to its documented skills directory. From a separate shell, you can run the optional notification helper using the [checkout-based example](README.md#try-a-local-notification).
 
 ## Choose a shared record store
 

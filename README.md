@@ -4,7 +4,8 @@ A small protocol for handing scoped work between AI agents and recording review 
 
 - [Installation and optional Engram setup](SETUP.md)
 - [Protocol](PROTOCOL.md)
-- [Agent skill](skills/agent-handoff/SKILL.md)
+- [Handoff skill](skills/agent-handoff/SKILL.md)
+- [Supplementary coordinator skill](skills/agent-coordinator/SKILL.md) — task ownership, follow-through, activity checks and shared-resource coordination
 - [Worked example](examples/handoff.md)
 
 ## Try a local notification
